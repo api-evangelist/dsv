@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-DSV A/S is a Danish transport and logistics group headquartered in Hedehusene, Denmark, and one of the world's largest freight forwarders — roughly 150,000 employees across more than 90 countries after its 2025 acquisition of Schenker from Deutsche Bahn. It sells air, sea, road, rail and parcel forwarding plus contract logistics and customs brokerage, sitting in the intermediation layer between shippers and the carriers, terminals and customs authorities it books capacity with. Its API posture is a real, publicly browsable Azure API Management developer portal at developer.dsv.com carrying 29 downloadable OpenAPI 3.0.1 contracts for booking, tracking, quoting, labels, documents, invoicing, customs, warehousing and webhooks — but every published product is a DEMO/test environment, production access is gated behind myDSV customer credentials and an 'apply to go live' step, and for a large part of DSV's customer base the real integration path is still EDIFACT D10B, ANSI X12 and DSV XML message packages moved over AS2, SFTP or HTTPS. The REST surface is entirely DSV-proprietary: no DCSA, IATA ONE Record, Cargo-XML or GS1 EPCIS conformance is claimed anywhere.
+DSV A/S is a Danish transport and logistics group x-coverage: state: gated reason: auth-required detail: All demo APIs are gated behind myDSV customer credentials and an apply-to-go-live step. evidence: - url: https://developer.dsv.com/ status: 200 checked: 2026-12-08 headquartered in Hedehusene, Denmark, and one of the world's largest freight forwarders — roughly 150,000 employees across more than 90 countries after its 2025 acquisition of Schenker from Deutsche Bahn. It sells air, sea, road, rail and parcel forwarding plus contract logistics and customs brokerage, sitting in the intermediation layer between shippers and the carriers, terminals and customs authorities it books capacity with. Its API posture is a real, publicly browsable Azure API Management developer portal at developer.dsv.com carrying 29 downloadable OpenAPI 3.0.1 contracts for booking, tracking, quoting, labels, documents, invoicing, customs, warehousing and webhooks — but every published product is a DEMO/test environment, production access is gated behind myDSV customer credentials and an 'apply to go live' step, and for a large part of DSV's customer base the real integration path is still EDIFACT D10B, ANSI X12 and DSV XML message packages moved over AS2, SFTP or HTTPS. The REST surface is entirely DSV-proprietary: no DCSA, IATA ONE Record, Cargo-XML or GS1 EPCIS conformance is claimed anywhere.
 
 **Areas:** Logistics · Supply Chain · Denmark · Freight Forwarding · Air Cargo · Ocean Freight · Road Freight · Rail Freight · Parcel · Contract Logistics · Warehousing · Customs
 
@@ -74,8 +74,6 @@ Everything profiled for DSV is published on APIs.io rather than in this reposito
 
 ### APIs (32)
 
-- [DSV Booking API](https://apis.io/apis/dsv/dsv-booking-api/) — Booking Api Service
-- [DSV Bookings API](https://apis.io/apis/dsv/dsv-bookings-api/) — The Bookings API from DSV — 8 operation(s) for bookings.
 - [DSV Booking Web Service API](https://apis.io/apis/dsv/dsv-bookingwebservice-api/) — The BookingWebService API from DSV — 1 operation(s) for bookingwebservice.
 - [DSV BPO Inbound API](https://apis.io/apis/dsv/dsv-bpo-inbound-api/) — The BPO Inbound API from DSV — 3 operation(s) for bpo inbound.
 - [DSV Declarations API](https://apis.io/apis/dsv/dsv-declarations-api/) — The Declarations API from DSV — 2 operation(s) for declarations.
@@ -92,12 +90,10 @@ Everything profiled for DSV is published on APIs.io rather than in this reposito
 - [DSV Public API](https://apis.io/apis/dsv/dsv-public-api/) — The Public API from DSV — 5 operation(s) for public.
 - [DSV Quote API](https://apis.io/apis/dsv/dsv-quote-api/) — The Quote API from DSV — 1 operation(s) for quote.
 - [DSV Shipment API](https://apis.io/apis/dsv/dsv-shipment-api/) — The Shipment API from DSV — 1 operation(s) for shipment.
-- [DSV Shipment details API](https://apis.io/apis/dsv/dsv-shipment-details-api/) — The Shipment details API from DSV — 4 operation(s) for shipment details.
 - [DSV Shipment document API](https://apis.io/apis/dsv/dsv-shipment-document-api/) — The Shipment document API from DSV — 1 operation(s) for shipment document.
 - [DSV Shipment documents API](https://apis.io/apis/dsv/dsv-shipment-documents-api/) — The Shipment documents API from DSV — 3 operation(s) for shipment documents.
 - [DSV Shipment list API](https://apis.io/apis/dsv/dsv-shipment-list-api/) — The Shipment list API from DSV — 1 operation(s) for shipment list.
 - [DSV Shipments API](https://apis.io/apis/dsv/dsv-shipments-api/) — The Shipments API from DSV — 1 operation(s) for shipments.
-- [DSV Status API](https://apis.io/apis/dsv/dsv-status-api/) — The Status API from DSV — 2 operation(s) for status.
 - [DSV Token API](https://apis.io/apis/dsv/dsv-token-api/) — The Token API from DSV — 1 operation(s) for token.
 - [DSV Tracking API](https://apis.io/apis/dsv/dsv-tracking-api/) — The Tracking API from DSV — 3 operation(s) for tracking.
 - [DSV Tracking Web Service V3 API](https://apis.io/apis/dsv/dsv-trackingwebservicev3-api/) — The TrackingWebServiceV3 API from DSV — 1 operation(s) for trackingwebservicev3.
@@ -105,11 +101,58 @@ Everything profiled for DSV is published on APIs.io rather than in this reposito
 - [DSV Upload attachment using Shipment Id API](https://apis.io/apis/dsv/dsv-upload-attachment-using-shipment-id-api/) — The Upload attachment using Shipment Id API from DSV — 1 operation(s) for upload attachment using shipment id.
 - [DSV Webhook API](https://apis.io/apis/dsv/dsv-webhook-api/) — The Webhook API from DSV — 3 operation(s) for webhook.
 - [DSV E Docs API](https://apis.io/apis/dsv/dsv-edocs-api/) — The EDocs API from DSV — 5 operation(s) for edocs.
-- [DSV Product Data API](https://apis.io/apis/dsv/dsv-product-data-api/) — The Product Data API from DSV — 1 operation(s) for product data.
+- [DSV Booking API](https://apis.io/apis/dsv/dsv-booking-api/) — Booking Api Service
+- [DSV Bookings API](https://apis.io/apis/dsv/dsv-bookings-api/) — The Bookings API from DSV, for bookings.
+- [DSV Product Data API](https://apis.io/apis/dsv/dsv-product-data-api/) — The Product Data API from DSV, for product data.
+- [DSV Shipment details API](https://apis.io/apis/dsv/dsv-shipment-details-api/) — The Shipment details API from DSV, for shipment details.
+- [DSV Status API](https://apis.io/apis/dsv/dsv-status-api/) — The Status API from DSV, for status.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [DSV Agentic Access](https://apis.io/agentic-access/dsv/dsv-agentic-access/)
+
+#### JSON Schema (53)
+
+The data models the API reads and writes.
+
+- [BulkBookingRequest](https://apis.io/schemas/dsv/dsv-bulk-booking-request/)
+- [BulkBookingResponse](https://apis.io/schemas/dsv/dsv-bulk-booking-response/)
+- [CustomsDeclarationEnvelope](https://apis.io/schemas/dsv/dsv-customs-declaration-envelope/)
+- [CustomsDeclarationRequest](https://apis.io/schemas/dsv/dsv-customs-declaration-request/)
+- [DeliveryNotificationDto](https://apis.io/schemas/dsv/dsv-delivery-notification-dto/)
+- [DeviceReadingFilterDto](https://apis.io/schemas/dsv/dsv-device-reading-filter-dto/)
+- [DeviceReadingResultModelDto](https://apis.io/schemas/dsv/dsv-device-reading-result-model-dto/)
+- [DocumentDto](https://apis.io/schemas/dsv/dsv-document-dto/)
+- [eDC.Web.Api.v2.Controllers.ChangeStateRequest](https://apis.io/schemas/dsv/dsv-e-dc-web-api-v2-controllers-change-state-request/)
+- [eDC.Web.Api.v2.Controllers.LoadPlanChangeStateRequest](https://apis.io/schemas/dsv/dsv-e-dc-web-api-v2-controllers-load-plan-change-state-request/)
+- [eDC.Web.Api.v2.Controllers.ReduceStateRequest](https://apis.io/schemas/dsv/dsv-e-dc-web-api-v2-controllers-reduce-state-request/)
+- [eDC.Web.Api.v2.Models.Entities.Booking](https://apis.io/schemas/dsv/dsv-e-dc-web-api-v2-models-entities-booking/)
+- [eDC.Web.Api.v2.Models.Entities.LoadPlan](https://apis.io/schemas/dsv/dsv-e-dc-web-api-v2-models-entities-load-plan/)
+- [eDC.Web.Api.v2.Models.Entities.Shipment](https://apis.io/schemas/dsv/dsv-e-dc-web-api-v2-models-entities-shipment/)
+- [eDC.Web.Api.v2.Models.Entities.StorageDoc](https://apis.io/schemas/dsv/dsv-e-dc-web-api-v2-models-entities-storage-doc/)
+- [eDC.Web.Api.v2.Models.EventRequest](https://apis.io/schemas/dsv/dsv-e-dc-web-api-v2-models-event-request/)
+- [eDC.Web.Api.v2.Models.OrderDto](https://apis.io/schemas/dsv/dsv-e-dc-web-api-v2-models-order-dto/)
+- [eDC.Web.Api.v2.Models.SearchRequest](https://apis.io/schemas/dsv/dsv-e-dc-web-api-v2-models-search-request/)
+- [eDC.Web.Api.v2.Models.Search.SearchRequest](https://apis.io/schemas/dsv/dsv-e-dc-web-api-v2-models-search-search-request/)
+- [InboundNotificationDto](https://apis.io/schemas/dsv/dsv-inbound-notification-dto/)
+- [InventoryByProductDto](https://apis.io/schemas/dsv/dsv-inventory-by-product-dto/)
+- [InvoiceDto](https://apis.io/schemas/dsv/dsv-invoice-dto/)
+- [InvoiceFilterDto](https://apis.io/schemas/dsv/dsv-invoice-filter-dto/)
+- [LabelsBookingIdGet200ApplicationPdf-jsonResponse](https://apis.io/schemas/dsv/dsv-labels-booking-id-get200-application-pdf-json-response/)
+- [ListParamsDTO](https://apis.io/schemas/dsv/dsv-list-params-dto/)
+- …and 28 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Dsv Context](https://apis.io/jsonld/dsv/dsv-context/)
 
 #### Collections (29)
 
@@ -142,6 +185,19 @@ Postman and Open Collection request collections.
 - [WMS Product Data (DEMO)](https://apis.io/collections/dsv/open-dsv-warehousing-productdata-demo-v1/)
 - …and 4 more published on APIs.io
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [DSV API Rules](https://apis.io/rules/dsv/dsv-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [DSV Authentication](https://apis.io/security/dsv/dsv-authentication/)
+- [DSV Domain Security](https://apis.io/security/dsv/dsv-domain-security/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -157,18 +213,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 38.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 42.2** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 67.9 |
 | Contract quality | 47.3 |
-| Contract governance | 0.0 |
-| Operational transparency | 34.2 |
+| Contract governance | 13.6 |
+| Operational transparency | 31.0 |
 | Developer ergonomics | 47.6 |
-| Access clarity | 23.7 |
+| Access clarity | 34.0 |
 
-**Agent readiness 31.9** — agent-ready
+**Agent readiness 28.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -181,7 +237,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | — |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -191,6 +247,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
 
