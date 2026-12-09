@@ -102,10 +102,10 @@ Everything profiled for DSV is published on APIs.io rather than in this reposito
 - [DSV Webhook API](https://apis.io/apis/dsv/dsv-webhook-api/) — The Webhook API from DSV — 3 operation(s) for webhook.
 - [DSV E Docs API](https://apis.io/apis/dsv/dsv-edocs-api/) — The EDocs API from DSV — 5 operation(s) for edocs.
 - [DSV Booking API](https://apis.io/apis/dsv/dsv-booking-api/) — Booking Api Service
-- [DSV Bookings API](https://apis.io/apis/dsv/dsv-bookings-api/) — The Bookings API from DSV, for bookings.
-- [DSV Product Data API](https://apis.io/apis/dsv/dsv-product-data-api/) — The Product Data API from DSV, for product data.
-- [DSV Shipment details API](https://apis.io/apis/dsv/dsv-shipment-details-api/) — The Shipment details API from DSV, for shipment details.
-- [DSV Status API](https://apis.io/apis/dsv/dsv-status-api/) — The Status API from DSV, for status.
+- [DSV Bookings API](https://apis.io/apis/dsv/dsv-bookings-api/) — The Bookings API from DSV — 8 operation(s) for bookings.
+- [DSV Product Data API](https://apis.io/apis/dsv/dsv-product-data-api/) — The Product Data API from DSV — 1 operation(s) for product data.
+- [DSV Shipment details API](https://apis.io/apis/dsv/dsv-shipment-details-api/) — The Shipment details API from DSV — 4 operation(s) for shipment details.
+- [DSV Status API](https://apis.io/apis/dsv/dsv-status-api/) — The Status API from DSV — 2 operation(s) for status.
 
 ### Published properties
 
